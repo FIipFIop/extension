@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Bravve Library",
+  "version": "0.1.0",
+  "description": "Your favorite sites, one click away. A new tab app library.",
+  "chrome_url_overrides": { "newtab": "index.html" },
+  "permissions": ["storage"],
+  "host_permissions": ["<all_urls>"],
+  "icons": { "16": "icons/16.png", "48": "icons/48.png", "128": "icons/128.png" },
+  "action": { "default_title": "Bravve Library" }
+}
